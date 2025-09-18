@@ -1,0 +1,2 @@
+INSERT INTO product_images (product_id, image_url, is_main)
+VALUES (3, 'images/iphone/i15p.jpg', true);
